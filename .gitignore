@@ -1,0 +1,8 @@
+*.pyc
+*.o
+ctu
+*.pch
+IpcStubs.h
+ipcdefs/auto.id
+ipcdefs/cache
+
