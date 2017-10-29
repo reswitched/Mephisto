@@ -48,6 +48,7 @@ typedef uint64_t gpid;
 const gptr TERMADDR = 1ULL << 61;
 
 #define FOURCC(a, b, c, d) (((d) << 24) | ((c) << 16) | ((b) << 8) | (a))
+
 #define ADDRFMT "%016lx"
 #define LONGFMT "%lx"
 
