@@ -31,6 +31,7 @@
 #include <type_traits>
 #include <vector>
 #include <sstream>
+
 using namespace std;
 
 typedef __int128_t int128_t;
@@ -43,6 +44,7 @@ typedef uint8_t guchar;
 typedef uint16_t gushort;
 typedef uint32_t ghandle;
 typedef uint64_t gpid;
+
 const gptr TERMADDR = 1ULL << 61;
 
 #define FOURCC(a, b, c, d) (((d) << 24) | ((c) << 16) | ((b) << 8) | (a))
